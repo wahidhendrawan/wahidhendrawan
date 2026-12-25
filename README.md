@@ -14,7 +14,7 @@
     <a href="https://www.linkedin.com/in/wahid-hendrawan-398385176/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="https://wahidhendrawan.onrender.com/">
+    <a href="https://wahidhendrawan.id/">
       <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" />
     </a>
     <a href="https://github.com/wahidhendrawan?tab=repositories">
@@ -257,7 +257,7 @@
   <a href="https://www.linkedin.com/in/wahid-hendrawan-398385176/">
     <img src="https://img.shields.io/badge/Discuss_Blue_Team_and_DFIR-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
-  <a href="https://wahidhendrawan.onrender.com/">
+  <a href="https://wahidhendrawan.id/">
     <img src="https://img.shields.io/badge/View_Portfolio-0F172A?style=for-the-badge&logo=firefox&logoColor=white" alt="View portfolio" />
   </a>
 </div>
