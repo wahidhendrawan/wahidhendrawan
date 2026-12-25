@@ -23,6 +23,7 @@ h1{font-size:2.5rem;color:#38bdf8;text-align:center;margin-bottom:.5rem}
 .badge-hunting{background:#f59e0b;color:#fef3c7}
 .badge-iac{background:#6366f1;color:#e0e7ff}
 .badge-converter{background:#7c3aed;color:#ddd6fe}
+.badge-supply{background:#0f766e;color:#ccfbf1}
 .badge-lab{background:#ef4444;color:#fecaca}
 .card p{color:#94a3b8;margin:.8rem 0;font-size:.9rem}
 .card a{display:inline-block;color:#38bdf8;text-decoration:none;font-weight:600;margin-right:1rem;font-size:.85rem}
@@ -34,61 +35,68 @@ footer a{color:#6b7280}
 <body>
 <div class="container">
 <h1>🛡️ Open Source Security Toolkit</h1>
-<p class="subtitle">9 production-ready security tools — detection engineering, threat intelligence, DFIR, hardening, pentest lab.</p>
+<p class="subtitle">10 production-ready security tools — detection engineering, threat intelligence, DFIR, hardening, vulnerability management, supply-chain auditing, pentest lab.</p>
 
 <div class="grid">
 <div class="card">
 <h3>🧭 Detection-Rules <span class="badge badge-detection">detection</span></h3>
-<p>836 rules across 9 platforms with 152 MITRE ATT&CK techniques. Sigma, Elastic, Splunk, Sentinel, Wazuh, Carbon Black, CrowdStrike, SentinelOne, Falco.</p>
+<p>938 rules across 9 platforms with 165 MITRE ATT&CK techniques and full ATT&CK mapping. Sigma, Elastic, Splunk, Sentinel, Wazuh, Carbon Black, CrowdStrike, SentinelOne, Falco.</p>
 <a href="https://github.com/wahidhendrawan/Detection-Rules">GitHub →</a>
 <a href="https://wahidhendrawan.github.io/Detection-Rules/">Live Docs →</a>
 </div>
 
 <div class="card">
 <h3>🛡️ PagerWesi <span class="badge badge-hardening">hardening</span></h3>
-<p>Cross-platform security baseline auditing — Linux, macOS, Windows, AWS, Azure, GCP, K8s, Docker, Terraform. HTML reports, CIS compliance scoring.</p>
+<p>Cross-platform security baseline auditing and controlled remediation — Linux, macOS, Windows, FreeBSD, Alpine, AWS, Azure, GCP, K8s, Docker, Terraform, TLS. 78 controls, OSCAL plan/results/POA&amp;M and evidence manifests, JSON/SARIF/HTML reports.</p>
 <a href="https://github.com/wahidhendrawan/PagerWesi">GitHub →</a>
 <a href="https://wahidhendrawan.github.io/PagerWesi/">Live Docs →</a>
 </div>
 
 <div class="card">
 <h3>🔁 YARA Sigma Studio <span class="badge badge-converter">converter</span></h3>
-<p>Convert YARA rules to Sigma + 7 native SIEM/EDR backends. IOC classification, MITRE ATT&CK tagging, CLI, Web UI, Docker Compose.</p>
+<p>Convert YARA rules to Sigma + 7 native SIEM/EDR backends, or reverse Sigma to YARA. Public-corpus fidelity benchmark, case-aware backend queries, IOC classification, ATT&amp;CK tagging, CLI, Web UI, Docker Compose.</p>
 <a href="https://github.com/wahidhendrawan/yara-sigma-webui">GitHub →</a>
 <a href="https://wahidhendrawan.github.io/yara-sigma-webui/">Live Docs →</a>
 </div>
 
 <div class="card">
+<h3>🧬 KalaScan <span class="badge badge-supply">supply chain</span></h3>
+<p>Rust scanner for repositories, packages and IDE extensions. YARA-X and regex detection, static binary triage, recursive deobfuscation, bounded emulation, ATT&amp;CK mapping, cross-ecosystem lockfile audits, GitHub Actions checks and an AI agent/MCP supply-chain audit. CLI, web UI, CI gates and Homebrew tap.</p>
+<a href="https://github.com/wahidhendrawan/KalaScan">GitHub →</a>
+<a href="https://wahidhendrawan.github.io/KalaScan/">Live Docs →</a>
+</div>
+
+<div class="card">
 <h3>🛰️ ThreatDock <span class="badge badge-intel">intelligence</span></h3>
-<p>Centralized threat intelligence & security operations. MISP, Slack/Teams/Telegram webhooks, IOC export (JSON/CSV/STIX), 25+ integrations.</p>
+<p>Threat intelligence and SOC workflows. MISP/STIX ingestion, IOC registry, alert triage with duplicate and fuzzy correlation groups, alert-fatigue metrics, read-only STIX 2.1 / TAXII 2.1 server, retention and case handoff to Forensis and GolekThreat.</p>
 <a href="https://github.com/wahidhendrawan/ThreatDock">GitHub →</a>
 <a href="https://wahidhendrawan.github.io/ThreatDock/">Live Docs →</a>
 </div>
 
 <div class="card">
 <h3>🔎 Forensis <span class="badge badge-dfir">dfir</span></h3>
-<p>Full DFIR platform — log & network analyzers, memory triage, Sigma/YARA correlation, MFA, Velociraptor-ready, Celery async workers.</p>
+<p>DFIR platform — log and network analyzers, memory triage, Sigma/YARA correlation, MFA. Case workspace with unified timeline and evidence chain of custody, finding triage lifecycle, Velociraptor VQL ingestion and ThreatDock handoff. Native Rust PCAP, log and Sigma engines.</p>
 <a href="https://github.com/wahidhendrawan/Forensis">GitHub →</a>
 <a href="https://wahidhendrawan.github.io/Forensis/">Live Docs →</a>
 </div>
 
 <div class="card">
 <h3>🎯 GolekThreat <span class="badge badge-hunting">hunting</span></h3>
-<p>Threat hunting playbook engine. Repeatable hunts, evidence tracking, ATT&CK Navigator export, Markdown reports, Docker Compose.</p>
+<p>Threat hunting playbook engine. Repeatable hunts, cron-scheduled hunts with multi-replica lease coordination, Elasticsearch and Splunk adapters, evidence tracking, ATT&amp;CK Navigator export, YAML playbooks, Markdown/HTML reports and ThreatDock case intake.</p>
 <a href="https://github.com/wahidhendrawan/GolekThreat">GitHub →</a>
 <a href="https://wahidhendrawan.github.io/GolekThreat/">Live Docs →</a>
 </div>
 
 <div class="card">
 <h3>📊 VulnBoard <span class="badge badge-vuln">vulnerability</span></h3>
-<p>VAPT Report Dashboard. Import Burp, ZAP, Nmap, Nessus, Nuclei, Qualys. PDF reports — OWASP, PCI DSS, NIST CSF, ISO 27001 frameworks.</p>
+<p>Vulnerability management and remediation. Import Burp, ZAP, Nmap, Nessus, Nuclei and Qualys; P0–P3 priority and SLA from severity, CVSS, EPSS and CISA KEV; owners, retests and due dates; Jira/Linear/GitHub tickets with state sync; PDF reports and standardized findings export.</p>
 <a href="https://github.com/wahidhendrawan/VulnBoard">GitHub →</a>
 <a href="https://wahidhendrawan.github.io/VulnBoard/">Live Docs →</a>
 </div>
 
 <div class="card">
 <h3>🏗️ IaC WebApps <span class="badge badge-iac">infrastructure</span></h3>
-<p>Visual Multi-IaC designer — Terraform, OpenTofu, Pulumi, Helm. AI Copilot (DeepSeek/GPT), cost estimator, DevSecOps scanner.</p>
+<p>Visual Multi-IaC designer — Terraform, OpenTofu, Pulumi, Helm. Browser-side plan preview, 11-control policy check with CI gate, AI Copilot guardrails, cost estimator, security scanner and GitHub Actions plan export.</p>
 <a href="https://github.com/wahidhendrawan/iac-webapps">GitHub →</a>
 <a href="https://wahidhendrawan.github.io/iac-webapps/">Live Docs →</a>
 </div>
@@ -102,7 +110,7 @@ footer a{color:#6b7280}
 </div>
 
 <footer>
-<p>Built by <a href="https://wahidhendrawan.onrender.com/">Wahid Hendrawan</a> · 9 tools · All MIT/GPL-3.0 licensed · 2024–2026</p>
+<p>Built by <a href="https://wahidhendrawan.onrender.com/">Wahid Hendrawan</a> · 10 tools · All GPL-3.0 licensed · 2024–2026</p>
 <p><a href="https://www.linkedin.com/in/wahid-hendrawan-398385176/">LinkedIn</a> · <a href="https://github.com/wahidhendrawan">GitHub</a></p>
 </footer>
 </div>
