@@ -2,12 +2,12 @@
   <img src="./assets/cyber-ops-banner.svg" alt="Cyber defense operations banner" width="100%" />
 
   <h1>Wahid Hendrawan</h1>
-  <h3>Blue Team Lead · Security Architect · DFIR · Threat Hunting · Threat Intelligence</h3>
+  <h3>Blue Team Lead · Security Architect · DFIR · Threat Hunting · Detection Engineering · Supply-Chain Security</h3>
 
   <p>
     I build practical security operations capabilities: detection engineering, incident response,
-    threat hunting, intelligence workflows, DFIR tooling, and low-cost security architecture for teams
-    that need security outcomes they can deploy, inspect, and maintain.
+    threat hunting, intelligence workflows, DFIR tooling, software supply-chain auditing, and low-cost
+    security architecture for teams that need security outcomes they can deploy, inspect, and maintain.
   </p>
 
   <p>
@@ -42,89 +42,102 @@
 | 🧪 DFIR | Log analysis, forensic triage, incident reconstruction, investigation tooling |
 | 🛰️ Threat Intelligence | IOC enrichment, CVE prioritization, OSINT collection, operational reporting |
 | 🏗️ Security Architecture | Low-cost security architecture, platform integration, defense capability roadmaps |
+| 🧬 Supply-Chain Security | Dependency and lockfile auditing, malicious-package detection, MCP/agent surface review |
 | ⚙️ Automation | Python, JavaScript, Docker, API integration, SOAR workflow automation |
 | ☁️ Cloud Security | AWS/Azure/GCP hardening, Kubernetes, compliance automation, IaC security |
 
 ---
 
-## 🚀 Mission Board — 9 Open Source Security Projects
+## 🚀 Mission Board — 10 Open Source Security Projects
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>🛡️ PagerWesi</h3>
-      <p>Cross-platform security baseline auditing and controlled remediation — Linux, macOS, Windows, FreeBSD, AWS, Azure, GCP, K8s, Docker, Terraform. 64 controls, JSON/SARIF/HTML reports for hosts and clouds alike, CIS-inspired compliance scoring.</p>
+      <p>Cross-platform security baseline auditing and controlled remediation — Linux, macOS, Windows, FreeBSD, Alpine, AWS, Azure, GCP, K8s, Docker, Terraform and TLS. 78 controls, OSCAL assessment plan/results/POA&amp;M and evidence manifests, JSON/SARIF/HTML reporting, CIS-inspired scoring and rollback-aware remediation.</p>
       <p>
         <a href="https://github.com/wahidhendrawan/PagerWesi"><img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="PagerWesi" /></a>
         <a href="https://wahidhendrawan.github.io/PagerWesi/"><img src="https://img.shields.io/badge/Live_Docs-16A34A?style=for-the-badge" alt="Documentation" /></a>
       </p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>🧭 Detection-Rules</h3>
-      <p>836 rules, 9 platforms, 152 MITRE ATT&CK techniques, release v1.5.0. Sigma · Elastic · Splunk · Sentinel · Wazuh · Carbon Black · CrowdStrike · SentinelOne · Falco. Feeds GolekThreat playbooks and Forensis correlation.</p>
+      <p>938 rules, 9 platforms, 165 MITRE ATT&amp;CK techniques, 100% ATT&amp;CK mapping, release v1.5.0. Sigma · Elastic · Splunk · Sentinel · Wazuh · Carbon Black · CrowdStrike · SentinelOne · Falco. Feeds GolekThreat playbooks and Forensis correlation.</p>
       <p>
         <a href="https://github.com/wahidhendrawan/Detection-Rules"><img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="Detection-Rules" /></a>
-        <img src="https://img.shields.io/badge/Detection_Engineering-2563EB?style=for-the-badge" alt="Detection engineering" />
+        <a href="https://wahidhendrawan.github.io/Detection-Rules/"><img src="https://img.shields.io/badge/Live_Docs-16A34A?style=for-the-badge" alt="Documentation" /></a>
       </p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🔁 YARA Sigma Studio</h3>
-      <p>Convert YARA rules to Sigma detections and 7 native SIEM/EDR query backends, or reverse Sigma to YARA. IOC classification, ATT&CK tagging, export straight into the Detection-Rules layout, CLI, API, Docker Compose.</p>
+      <p>Convert YARA rules to Sigma and 7 native SIEM/EDR query backends, or reverse Sigma to YARA. Public-corpus fidelity benchmark, case-aware backend queries, IOC classification, ATT&amp;CK tagging, Detection-Rules export, CLI, API and Docker Compose.</p>
       <p>
         <a href="https://github.com/wahidhendrawan/yara-sigma-webui"><img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="YARA Sigma Studio" /></a>
-        <img src="https://img.shields.io/badge/YARA_to_Sigma-7C3AED?style=for-the-badge" alt="YARA to Sigma" />
+        <a href="https://wahidhendrawan.github.io/yara-sigma-webui/"><img src="https://img.shields.io/badge/Live_Docs-16A34A?style=for-the-badge" alt="Documentation" /></a>
       </p>
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>🛰️ ThreatDock</h3>
-      <p>Centralized threat intelligence & security operations platform. MISP integration, Slack/Teams/Telegram webhooks, IOC registry, STIX export.</p>
+      <p>Threat intelligence and SOC workflow platform. MISP/STIX ingestion, IOC registry, alert triage with duplicate and fuzzy correlation groups, alert-fatigue metrics, read-only STIX 2.1 / TAXII 2.1 server, retention, and case handoff to Forensis and GolekThreat.</p>
       <p>
         <a href="https://github.com/wahidhendrawan/ThreatDock"><img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="ThreatDock" /></a>
-        <img src="https://img.shields.io/badge/Threat_Intel-0891B2?style=for-the-badge" alt="Threat intelligence" />
-      </p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🔎 Forensis</h3>
-      <p>DFIR platform — log & network analyzers, memory triage, Sigma/YARA correlation, MFA. PCAP flows, log scanning and Sigma matching run in native Rust engines verified against the Python reference.</p>
-      <p>
-        <a href="https://github.com/wahidhendrawan/Forensis"><img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="Forensis" /></a>
-        <img src="https://img.shields.io/badge/DFIR-DC2626?style=for-the-badge" alt="DFIR" />
-      </p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🎯 GolekThreat</h3>
-      <p>Threat hunting playbook engine. Repeatable hunts, evidence tracking, ATT&CK coverage, Markdown reports, viewer/analyst/admin accounts, and Sigma rules from Detection-Rules imported as playbooks.</p>
-      <p>
-        <a href="https://github.com/wahidhendrawan/GolekThreat"><img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="GolekThreat" /></a>
-        <img src="https://img.shields.io/badge/Threat_Hunting-F59E0B?style=for-the-badge" alt="Threat Hunting" />
+        <a href="https://wahidhendrawan.github.io/ThreatDock/"><img src="https://img.shields.io/badge/Live_Docs-16A34A?style=for-the-badge" alt="Documentation" /></a>
       </p>
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <h3>🔎 Forensis</h3>
+      <p>DFIR platform — log and network analyzers, memory triage, Sigma/YARA correlation, MFA. Case workspace with unified timeline and evidence chain of custody, finding triage lifecycle, Velociraptor VQL ingestion and ThreatDock handoff. PCAP, log scanning and Sigma matching run in native Rust engines.</p>
+      <p>
+        <a href="https://github.com/wahidhendrawan/Forensis"><img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="Forensis" /></a>
+        <a href="https://wahidhendrawan.github.io/Forensis/"><img src="https://img.shields.io/badge/Live_Docs-16A34A?style=for-the-badge" alt="Documentation" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎯 GolekThreat</h3>
+      <p>Threat hunting playbook engine. Repeatable hunts, cron-scheduled hunts with multi-replica lease coordination, Elasticsearch and Splunk adapters, evidence tracking, ATT&amp;CK coverage, YAML playbooks, Markdown/HTML reports and ThreatDock case intake.</p>
+      <p>
+        <a href="https://github.com/wahidhendrawan/GolekThreat"><img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="GolekThreat" /></a>
+        <a href="https://wahidhendrawan.github.io/GolekThreat/"><img src="https://img.shields.io/badge/Live_Docs-16A34A?style=for-the-badge" alt="Documentation" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧬 KalaScan</h3>
+      <p>Rust scanner for repositories, packages and IDE extensions. YARA-X and regex detection, static binary triage, recursive deobfuscation, bounded emulation, ATT&amp;CK mapping, cross-ecosystem lockfile audits, GitHub Actions checks and an AI agent/MCP supply-chain audit. CLI, self-hosted web UI, CI gates and Homebrew tap.</p>
+      <p>
+        <a href="https://github.com/wahidhendrawan/KalaScan"><img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="KalaScan" /></a>
+        <a href="https://wahidhendrawan.github.io/KalaScan/"><img src="https://img.shields.io/badge/Live_Docs-16A34A?style=for-the-badge" alt="Documentation" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3>📊 VulnBoard</h3>
-      <p>VAPT Report Dashboard. Import Burp, ZAP, Nmap, Nessus, Nuclei. PDF reports — OWASP, PCI DSS 4.0, NIST CSF, ISO 27001 frameworks.</p>
+      <p>Vulnerability management and remediation. Import Burp, ZAP, Nmap, Nessus, Nuclei and Qualys; P0–P3 priority and SLA from severity, CVSS, EPSS and CISA KEV; owners, retests and due dates; Jira, Linear and GitHub tickets with state sync; PDF reports and standardized findings export.</p>
       <p>
         <a href="https://github.com/wahidhendrawan/VulnBoard"><img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="VulnBoard" /></a>
-        <img src="https://img.shields.io/badge/Vuln_Management-EA580C?style=for-the-badge" alt="Vulnerability Management" />
+        <a href="https://wahidhendrawan.github.io/VulnBoard/"><img src="https://img.shields.io/badge/Live_Docs-16A34A?style=for-the-badge" alt="Documentation" /></a>
       </p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🏗️ IaC WebApps</h3>
-      <p>Visual Multi-IaC designer — generate Terraform, OpenTofu, Pulumi, or Helm. AI Copilot (DeepSeek/GPT), cost estimator, security scanner.</p>
+      <p>Visual Multi-IaC designer — Terraform, OpenTofu, Pulumi and Helm. Browser-side plan preview, 11-control policy check with CI gate, AI Copilot guardrails, cost estimator, security scanner and GitHub Actions plan export.</p>
       <p>
         <a href="https://github.com/wahidhendrawan/iac-webapps"><img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="IaC WebApps" /></a>
-        <img src="https://img.shields.io/badge/Infrastructure_as_Code-6366F1?style=for-the-badge" alt="IaC" />
+        <a href="https://wahidhendrawan.github.io/iac-webapps/"><img src="https://img.shields.io/badge/Live_Docs-16A34A?style=for-the-badge" alt="Documentation" /></a>
       </p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>🐳 DVWA Compose</h3>
       <p>DVWA lab with Nginx TLS, multi-arch (x86_64 + ARM). Difficulty toggle, optional Wazuh SIEM agent for security training.</p>
       <p>
         <a href="https://github.com/wahidhendrawan/dvwa-compose"><img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="DVWA Compose" /></a>
-        <img src="https://img.shields.io/badge/Pentest_Lab-EF4444?style=for-the-badge" alt="Pentest Lab" />
+        <a href="https://wahidhendrawan.github.io/dvwa-compose/"><img src="https://img.shields.io/badge/Live_Docs-16A34A?style=for-the-badge" alt="Documentation" /></a>
       </p>
     </td>
   </tr>
@@ -138,11 +151,11 @@
 
 | Metric | Value |
 |---|---|
-| 🔰 Public Repositories | **9** |
-| 🛡️ Security Projects | **Detection · DFIR · Intel · Hardening · Pentest** |
-| 📏 Detection Rules | **836 rules · 9 platforms** |
-| 🗺️ MITRE ATT&CK | **152 techniques mapped** |
-| 🔒 All repos | **OpenSSF Scorecard · CodeQL · Gitleaks · Dependabot · Pre-commit** |
+| 🔰 Portfolio Projects | **10** |
+| 🛡️ Security Projects | **Detection · DFIR · Intel · Hunting · Hardening · Vuln · Supply Chain · Pentest** |
+| 📏 Detection Rules | **938 rules · 9 platforms** |
+| 🗺️ MITRE ATT&CK | **165 techniques mapped** |
+| 🔒 Public repos | **OpenSSF Scorecard · Gitleaks · Dependabot · Dependency review · Trivy** |
 | 🌐 Languages | Python · Rust · TypeScript · JavaScript · Shell |
 
 </div>
@@ -225,7 +238,7 @@
 - Learning new security and infrastructure tooling continuously.
 - Designing low-cost IT security architecture that is practical to operate.
 - Publishing reusable detection engineering and threat hunting content.
-- Improving practical SOC, DFIR, and CTI tooling for small and medium security teams.
+- Improving practical SOC, DFIR, CTI and supply-chain tooling for small and medium security teams.
 - Sharing knowledge for the advancement of Indonesian cybersecurity education.
 
 ---
